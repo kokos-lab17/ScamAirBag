@@ -207,6 +207,3 @@ Import `postman/ScamAirbag.postman_collection.json` into Postman. Set `baseUrl` 
 - **APIMatic:** see [`docs/APIMATIC_CONTEXT_PLUGIN.md`](docs/APIMATIC_CONTEXT_PLUGIN.md). This is a developer workflow note, not a runtime integration.
 - **Postman:** see the included collection for API testing.
 
-## Security before public deployment
-
-This prototype still needs authentication, per-user authorization, rate limiting, abuse monitoring, secret rotation, retention controls, and a formal privacy review before public use. Keep it on Sandbox credentials until those controls are implemented.
